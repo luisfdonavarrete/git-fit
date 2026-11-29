@@ -21,9 +21,7 @@ const options: { value: Appearance; label: string; icon: LucideIcon }[] = [
  * Settings → Appearance.
  */
 export function AppearanceToggle({ className }: { className?: string }) {
-    const { appearance, resolvedAppearance, updateAppearance } =
-        useAppearance();
-    const CurrentIcon = resolvedAppearance === 'dark' ? Moon : Sun;
+    const { appearance, updateAppearance } = useAppearance();
 
     return (
         <DropdownMenu>
@@ -34,7 +32,9 @@ export function AppearanceToggle({ className }: { className?: string }) {
                     className={className}
                     aria-label="Change theme"
                 >
-                    <CurrentIcon className="size-[1.1rem]" />
+                    {/* Picked by the `dark` class on <html>, which is set before hydration, so SSR and client markup match. */}
+                    <Sun className="size-[1.1rem] dark:hidden" />
+                    <Moon className="hidden size-[1.1rem] dark:block" />
                 </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="w-36">
