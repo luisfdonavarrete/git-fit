@@ -1,0 +1,1607 @@
+[
+    {
+        "name": "Sample Berry Overnight Oats",
+        "slug": "sample-berry-overnight-oats",
+        "meal_types": ["breakfast"],
+        "image": null,
+        "dietary_tags": ["vegetarian"],
+        "versions": [
+            {
+                "calorie_range": 0,
+                "calories": 150,
+                "protein_g": 7.5,
+                "carbs_g": 20.6,
+                "fat_g": 4.2,
+                "fiber_g": 2.7,
+                "sugar_g": 4.7,
+                "sodium_mg": 40,
+                "prep_minutes": 5,
+                "ingredients": [
+                    {
+                        "name": "Rolled oats",
+                        "quantity": 16.7,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Milk",
+                        "quantity": 66.7,
+                        "unit": "ml",
+                        "note": "any kind"
+                    },
+                    {
+                        "name": "Mixed berries",
+                        "quantity": 26.7,
+                        "unit": "g",
+                        "note": "fresh or frozen"
+                    },
+                    {
+                        "name": "Chia seeds",
+                        "quantity": 3.3,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Combine the oats, milk and chia seeds in a jar.",
+                    "Top with the berries.",
+                    "Refrigerate overnight and eat cold."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 200,
+                "calories": 250,
+                "protein_g": 12.5,
+                "carbs_g": 34.4,
+                "fat_g": 6.9,
+                "fiber_g": 4.4,
+                "sugar_g": 7.8,
+                "sodium_mg": 67,
+                "prep_minutes": 5,
+                "ingredients": [
+                    {
+                        "name": "Rolled oats",
+                        "quantity": 27.8,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Milk",
+                        "quantity": 111.1,
+                        "unit": "ml",
+                        "note": "any kind"
+                    },
+                    {
+                        "name": "Mixed berries",
+                        "quantity": 44.4,
+                        "unit": "g",
+                        "note": "fresh or frozen"
+                    },
+                    {
+                        "name": "Chia seeds",
+                        "quantity": 5.6,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Combine the oats, milk and chia seeds in a jar.",
+                    "Top with the berries.",
+                    "Refrigerate overnight and eat cold."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 300,
+                "calories": 350,
+                "protein_g": 17.5,
+                "carbs_g": 48.1,
+                "fat_g": 9.7,
+                "fiber_g": 6.2,
+                "sugar_g": 10.9,
+                "sodium_mg": 93,
+                "prep_minutes": 5,
+                "ingredients": [
+                    {
+                        "name": "Rolled oats",
+                        "quantity": 38.9,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Milk",
+                        "quantity": 155.6,
+                        "unit": "ml",
+                        "note": "any kind"
+                    },
+                    {
+                        "name": "Mixed berries",
+                        "quantity": 62.2,
+                        "unit": "g",
+                        "note": "fresh or frozen"
+                    },
+                    {
+                        "name": "Chia seeds",
+                        "quantity": 7.8,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Combine the oats, milk and chia seeds in a jar.",
+                    "Top with the berries.",
+                    "Refrigerate overnight and eat cold."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 400,
+                "calories": 450,
+                "protein_g": 22.5,
+                "carbs_g": 61.9,
+                "fat_g": 12.5,
+                "fiber_g": 8.0,
+                "sugar_g": 14.0,
+                "sodium_mg": 120,
+                "prep_minutes": 5,
+                "ingredients": [
+                    {
+                        "name": "Rolled oats",
+                        "quantity": 50.0,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Milk",
+                        "quantity": 200.0,
+                        "unit": "ml",
+                        "note": "any kind"
+                    },
+                    {
+                        "name": "Mixed berries",
+                        "quantity": 80.0,
+                        "unit": "g",
+                        "note": "fresh or frozen"
+                    },
+                    {
+                        "name": "Chia seeds",
+                        "quantity": 10.0,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Combine the oats, milk and chia seeds in a jar.",
+                    "Top with the berries.",
+                    "Refrigerate overnight and eat cold."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 500,
+                "calories": 550,
+                "protein_g": 27.5,
+                "carbs_g": 75.6,
+                "fat_g": 15.3,
+                "fiber_g": 9.8,
+                "sugar_g": 17.1,
+                "sodium_mg": 147,
+                "prep_minutes": 5,
+                "ingredients": [
+                    {
+                        "name": "Rolled oats",
+                        "quantity": 61.1,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Milk",
+                        "quantity": 244.4,
+                        "unit": "ml",
+                        "note": "any kind"
+                    },
+                    {
+                        "name": "Mixed berries",
+                        "quantity": 97.8,
+                        "unit": "g",
+                        "note": "fresh or frozen"
+                    },
+                    {
+                        "name": "Chia seeds",
+                        "quantity": 12.2,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Combine the oats, milk and chia seeds in a jar.",
+                    "Top with the berries.",
+                    "Refrigerate overnight and eat cold."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 600,
+                "calories": 650,
+                "protein_g": 32.5,
+                "carbs_g": 89.4,
+                "fat_g": 18.1,
+                "fiber_g": 11.6,
+                "sugar_g": 20.2,
+                "sodium_mg": 173,
+                "prep_minutes": 5,
+                "ingredients": [
+                    {
+                        "name": "Rolled oats",
+                        "quantity": 72.2,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Milk",
+                        "quantity": 288.9,
+                        "unit": "ml",
+                        "note": "any kind"
+                    },
+                    {
+                        "name": "Mixed berries",
+                        "quantity": 115.6,
+                        "unit": "g",
+                        "note": "fresh or frozen"
+                    },
+                    {
+                        "name": "Chia seeds",
+                        "quantity": 14.4,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Combine the oats, milk and chia seeds in a jar.",
+                    "Top with the berries.",
+                    "Refrigerate overnight and eat cold."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 700,
+                "calories": 750,
+                "protein_g": 37.5,
+                "carbs_g": 103.1,
+                "fat_g": 20.8,
+                "fiber_g": 13.3,
+                "sugar_g": 23.3,
+                "sodium_mg": 200,
+                "prep_minutes": 5,
+                "ingredients": [
+                    {
+                        "name": "Rolled oats",
+                        "quantity": 83.3,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Milk",
+                        "quantity": 333.3,
+                        "unit": "ml",
+                        "note": "any kind"
+                    },
+                    {
+                        "name": "Mixed berries",
+                        "quantity": 133.3,
+                        "unit": "g",
+                        "note": "fresh or frozen"
+                    },
+                    {
+                        "name": "Chia seeds",
+                        "quantity": 16.7,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Combine the oats, milk and chia seeds in a jar.",
+                    "Top with the berries.",
+                    "Refrigerate overnight and eat cold."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 800,
+                "calories": 850,
+                "protein_g": 42.5,
+                "carbs_g": 116.9,
+                "fat_g": 23.6,
+                "fiber_g": 15.1,
+                "sugar_g": 26.4,
+                "sodium_mg": 227,
+                "prep_minutes": 5,
+                "ingredients": [
+                    {
+                        "name": "Rolled oats",
+                        "quantity": 94.4,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Milk",
+                        "quantity": 377.8,
+                        "unit": "ml",
+                        "note": "any kind"
+                    },
+                    {
+                        "name": "Mixed berries",
+                        "quantity": 151.1,
+                        "unit": "g",
+                        "note": "fresh or frozen"
+                    },
+                    {
+                        "name": "Chia seeds",
+                        "quantity": 18.9,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Combine the oats, milk and chia seeds in a jar.",
+                    "Top with the berries.",
+                    "Refrigerate overnight and eat cold."
+                ],
+                "notes": "Sample data for local development."
+            }
+        ]
+    },
+    {
+        "name": "Sample Chicken Rice Bowl",
+        "slug": "sample-chicken-rice-bowl",
+        "meal_types": ["lunch"],
+        "image": null,
+        "dietary_tags": ["gluten_free", "dairy_free"],
+        "versions": [
+            {
+                "calorie_range": 0,
+                "calories": 150,
+                "protein_g": 13.1,
+                "carbs_g": 16.9,
+                "fat_g": 3.3,
+                "fiber_g": 1.3,
+                "sugar_g": 1.0,
+                "sodium_mg": 160,
+                "prep_minutes": 20,
+                "ingredients": [
+                    {
+                        "name": "Chicken breast",
+                        "quantity": 40.0,
+                        "unit": "g",
+                        "note": "diced"
+                    },
+                    {
+                        "name": "Cooked rice",
+                        "quantity": 40.0,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Broccoli",
+                        "quantity": 26.7,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 1.7,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Cook the chicken in the oil until browned.",
+                    "Steam the broccoli.",
+                    "Serve the chicken and broccoli over the rice."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 200,
+                "calories": 250,
+                "protein_g": 21.9,
+                "carbs_g": 28.1,
+                "fat_g": 5.6,
+                "fiber_g": 2.2,
+                "sugar_g": 1.7,
+                "sodium_mg": 267,
+                "prep_minutes": 20,
+                "ingredients": [
+                    {
+                        "name": "Chicken breast",
+                        "quantity": 66.7,
+                        "unit": "g",
+                        "note": "diced"
+                    },
+                    {
+                        "name": "Cooked rice",
+                        "quantity": 66.7,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Broccoli",
+                        "quantity": 44.4,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 2.8,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Cook the chicken in the oil until browned.",
+                    "Steam the broccoli.",
+                    "Serve the chicken and broccoli over the rice."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 300,
+                "calories": 350,
+                "protein_g": 30.6,
+                "carbs_g": 39.4,
+                "fat_g": 7.8,
+                "fiber_g": 3.1,
+                "sugar_g": 2.3,
+                "sodium_mg": 373,
+                "prep_minutes": 20,
+                "ingredients": [
+                    {
+                        "name": "Chicken breast",
+                        "quantity": 93.3,
+                        "unit": "g",
+                        "note": "diced"
+                    },
+                    {
+                        "name": "Cooked rice",
+                        "quantity": 93.3,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Broccoli",
+                        "quantity": 62.2,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 3.9,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Cook the chicken in the oil until browned.",
+                    "Steam the broccoli.",
+                    "Serve the chicken and broccoli over the rice."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 400,
+                "calories": 450,
+                "protein_g": 39.4,
+                "carbs_g": 50.6,
+                "fat_g": 10.0,
+                "fiber_g": 4.0,
+                "sugar_g": 3.0,
+                "sodium_mg": 480,
+                "prep_minutes": 20,
+                "ingredients": [
+                    {
+                        "name": "Chicken breast",
+                        "quantity": 120.0,
+                        "unit": "g",
+                        "note": "diced"
+                    },
+                    {
+                        "name": "Cooked rice",
+                        "quantity": 120.0,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Broccoli",
+                        "quantity": 80.0,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 5.0,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Cook the chicken in the oil until browned.",
+                    "Steam the broccoli.",
+                    "Serve the chicken and broccoli over the rice."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 500,
+                "calories": 550,
+                "protein_g": 48.1,
+                "carbs_g": 61.9,
+                "fat_g": 12.2,
+                "fiber_g": 4.9,
+                "sugar_g": 3.7,
+                "sodium_mg": 587,
+                "prep_minutes": 20,
+                "ingredients": [
+                    {
+                        "name": "Chicken breast",
+                        "quantity": 146.7,
+                        "unit": "g",
+                        "note": "diced"
+                    },
+                    {
+                        "name": "Cooked rice",
+                        "quantity": 146.7,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Broccoli",
+                        "quantity": 97.8,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 6.1,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Cook the chicken in the oil until browned.",
+                    "Steam the broccoli.",
+                    "Serve the chicken and broccoli over the rice."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 600,
+                "calories": 650,
+                "protein_g": 56.9,
+                "carbs_g": 73.1,
+                "fat_g": 14.4,
+                "fiber_g": 5.8,
+                "sugar_g": 4.3,
+                "sodium_mg": 693,
+                "prep_minutes": 20,
+                "ingredients": [
+                    {
+                        "name": "Chicken breast",
+                        "quantity": 173.3,
+                        "unit": "g",
+                        "note": "diced"
+                    },
+                    {
+                        "name": "Cooked rice",
+                        "quantity": 173.3,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Broccoli",
+                        "quantity": 115.6,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 7.2,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Cook the chicken in the oil until browned.",
+                    "Steam the broccoli.",
+                    "Serve the chicken and broccoli over the rice."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 700,
+                "calories": 750,
+                "protein_g": 65.6,
+                "carbs_g": 84.4,
+                "fat_g": 16.7,
+                "fiber_g": 6.7,
+                "sugar_g": 5.0,
+                "sodium_mg": 800,
+                "prep_minutes": 20,
+                "ingredients": [
+                    {
+                        "name": "Chicken breast",
+                        "quantity": 200.0,
+                        "unit": "g",
+                        "note": "diced"
+                    },
+                    {
+                        "name": "Cooked rice",
+                        "quantity": 200.0,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Broccoli",
+                        "quantity": 133.3,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 8.3,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Cook the chicken in the oil until browned.",
+                    "Steam the broccoli.",
+                    "Serve the chicken and broccoli over the rice."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 800,
+                "calories": 850,
+                "protein_g": 74.4,
+                "carbs_g": 95.6,
+                "fat_g": 18.9,
+                "fiber_g": 7.6,
+                "sugar_g": 5.7,
+                "sodium_mg": 907,
+                "prep_minutes": 20,
+                "ingredients": [
+                    {
+                        "name": "Chicken breast",
+                        "quantity": 226.7,
+                        "unit": "g",
+                        "note": "diced"
+                    },
+                    {
+                        "name": "Cooked rice",
+                        "quantity": 226.7,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Broccoli",
+                        "quantity": 151.1,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 9.4,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Cook the chicken in the oil until browned.",
+                    "Steam the broccoli.",
+                    "Serve the chicken and broccoli over the rice."
+                ],
+                "notes": "Sample data for local development."
+            }
+        ]
+    },
+    {
+        "name": "Sample Salmon and Potatoes",
+        "slug": "sample-salmon-and-potatoes",
+        "meal_types": ["dinner"],
+        "image": null,
+        "dietary_tags": ["gluten_free", "dairy_free"],
+        "versions": [
+            {
+                "calorie_range": 0,
+                "calories": 150,
+                "protein_g": 11.2,
+                "carbs_g": 13.1,
+                "fat_g": 5.8,
+                "fiber_g": 1.7,
+                "sugar_g": 1.0,
+                "sodium_mg": 117,
+                "prep_minutes": 30,
+                "ingredients": [
+                    {
+                        "name": "Salmon fillet",
+                        "quantity": 36.7,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Potatoes",
+                        "quantity": 60.0,
+                        "unit": "g",
+                        "note": "cubed"
+                    },
+                    {
+                        "name": "Green beans",
+                        "quantity": 26.7,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 1.7,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Roast the potatoes with the oil for 20 minutes.",
+                    "Add the salmon and green beans to the tray.",
+                    "Roast 10 more minutes until the salmon flakes."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 200,
+                "calories": 250,
+                "protein_g": 18.8,
+                "carbs_g": 21.9,
+                "fat_g": 9.7,
+                "fiber_g": 2.8,
+                "sugar_g": 1.7,
+                "sodium_mg": 194,
+                "prep_minutes": 30,
+                "ingredients": [
+                    {
+                        "name": "Salmon fillet",
+                        "quantity": 61.1,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Potatoes",
+                        "quantity": 100.0,
+                        "unit": "g",
+                        "note": "cubed"
+                    },
+                    {
+                        "name": "Green beans",
+                        "quantity": 44.4,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 2.8,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Roast the potatoes with the oil for 20 minutes.",
+                    "Add the salmon and green beans to the tray.",
+                    "Roast 10 more minutes until the salmon flakes."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 300,
+                "calories": 350,
+                "protein_g": 26.2,
+                "carbs_g": 30.6,
+                "fat_g": 13.6,
+                "fiber_g": 3.9,
+                "sugar_g": 2.3,
+                "sodium_mg": 272,
+                "prep_minutes": 30,
+                "ingredients": [
+                    {
+                        "name": "Salmon fillet",
+                        "quantity": 85.6,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Potatoes",
+                        "quantity": 140.0,
+                        "unit": "g",
+                        "note": "cubed"
+                    },
+                    {
+                        "name": "Green beans",
+                        "quantity": 62.2,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 3.9,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Roast the potatoes with the oil for 20 minutes.",
+                    "Add the salmon and green beans to the tray.",
+                    "Roast 10 more minutes until the salmon flakes."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 400,
+                "calories": 450,
+                "protein_g": 33.8,
+                "carbs_g": 39.4,
+                "fat_g": 17.5,
+                "fiber_g": 5.0,
+                "sugar_g": 3.0,
+                "sodium_mg": 350,
+                "prep_minutes": 30,
+                "ingredients": [
+                    {
+                        "name": "Salmon fillet",
+                        "quantity": 110.0,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Potatoes",
+                        "quantity": 180.0,
+                        "unit": "g",
+                        "note": "cubed"
+                    },
+                    {
+                        "name": "Green beans",
+                        "quantity": 80.0,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 5.0,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Roast the potatoes with the oil for 20 minutes.",
+                    "Add the salmon and green beans to the tray.",
+                    "Roast 10 more minutes until the salmon flakes."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 500,
+                "calories": 550,
+                "protein_g": 41.2,
+                "carbs_g": 48.1,
+                "fat_g": 21.4,
+                "fiber_g": 6.1,
+                "sugar_g": 3.7,
+                "sodium_mg": 428,
+                "prep_minutes": 30,
+                "ingredients": [
+                    {
+                        "name": "Salmon fillet",
+                        "quantity": 134.4,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Potatoes",
+                        "quantity": 220.0,
+                        "unit": "g",
+                        "note": "cubed"
+                    },
+                    {
+                        "name": "Green beans",
+                        "quantity": 97.8,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 6.1,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Roast the potatoes with the oil for 20 minutes.",
+                    "Add the salmon and green beans to the tray.",
+                    "Roast 10 more minutes until the salmon flakes."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 600,
+                "calories": 650,
+                "protein_g": 48.8,
+                "carbs_g": 56.9,
+                "fat_g": 25.3,
+                "fiber_g": 7.2,
+                "sugar_g": 4.3,
+                "sodium_mg": 506,
+                "prep_minutes": 30,
+                "ingredients": [
+                    {
+                        "name": "Salmon fillet",
+                        "quantity": 158.9,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Potatoes",
+                        "quantity": 260.0,
+                        "unit": "g",
+                        "note": "cubed"
+                    },
+                    {
+                        "name": "Green beans",
+                        "quantity": 115.6,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 7.2,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Roast the potatoes with the oil for 20 minutes.",
+                    "Add the salmon and green beans to the tray.",
+                    "Roast 10 more minutes until the salmon flakes."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 700,
+                "calories": 750,
+                "protein_g": 56.2,
+                "carbs_g": 65.6,
+                "fat_g": 29.2,
+                "fiber_g": 8.3,
+                "sugar_g": 5.0,
+                "sodium_mg": 583,
+                "prep_minutes": 30,
+                "ingredients": [
+                    {
+                        "name": "Salmon fillet",
+                        "quantity": 183.3,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Potatoes",
+                        "quantity": 300.0,
+                        "unit": "g",
+                        "note": "cubed"
+                    },
+                    {
+                        "name": "Green beans",
+                        "quantity": 133.3,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 8.3,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Roast the potatoes with the oil for 20 minutes.",
+                    "Add the salmon and green beans to the tray.",
+                    "Roast 10 more minutes until the salmon flakes."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 800,
+                "calories": 850,
+                "protein_g": 63.8,
+                "carbs_g": 74.4,
+                "fat_g": 33.1,
+                "fiber_g": 9.4,
+                "sugar_g": 5.7,
+                "sodium_mg": 661,
+                "prep_minutes": 30,
+                "ingredients": [
+                    {
+                        "name": "Salmon fillet",
+                        "quantity": 207.8,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Potatoes",
+                        "quantity": 340.0,
+                        "unit": "g",
+                        "note": "cubed"
+                    },
+                    {
+                        "name": "Green beans",
+                        "quantity": 151.1,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Olive oil",
+                        "quantity": 9.4,
+                        "unit": "ml",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Roast the potatoes with the oil for 20 minutes.",
+                    "Add the salmon and green beans to the tray.",
+                    "Roast 10 more minutes until the salmon flakes."
+                ],
+                "notes": "Sample data for local development."
+            }
+        ]
+    },
+    {
+        "name": "Sample Apple and Peanut Butter",
+        "slug": "sample-apple-and-peanut-butter",
+        "meal_types": ["snack"],
+        "image": null,
+        "dietary_tags": ["vegan", "gluten_free"],
+        "versions": [
+            {
+                "calorie_range": 0,
+                "calories": 150,
+                "protein_g": 3.8,
+                "carbs_g": 16.9,
+                "fat_g": 7.5,
+                "fiber_g": 2.0,
+                "sugar_g": 6.7,
+                "sodium_mg": 37,
+                "prep_minutes": 2,
+                "ingredients": [
+                    {
+                        "name": "Apple",
+                        "quantity": 60.0,
+                        "unit": "g",
+                        "note": "sliced"
+                    },
+                    {
+                        "name": "Peanut butter",
+                        "quantity": 10.7,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Slice the apple.",
+                    "Serve with the peanut butter for dipping."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 200,
+                "calories": 250,
+                "protein_g": 6.2,
+                "carbs_g": 28.1,
+                "fat_g": 12.5,
+                "fiber_g": 3.3,
+                "sugar_g": 11.1,
+                "sodium_mg": 61,
+                "prep_minutes": 2,
+                "ingredients": [
+                    {
+                        "name": "Apple",
+                        "quantity": 100.0,
+                        "unit": "g",
+                        "note": "sliced"
+                    },
+                    {
+                        "name": "Peanut butter",
+                        "quantity": 17.8,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Slice the apple.",
+                    "Serve with the peanut butter for dipping."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 300,
+                "calories": 350,
+                "protein_g": 8.8,
+                "carbs_g": 39.4,
+                "fat_g": 17.5,
+                "fiber_g": 4.7,
+                "sugar_g": 15.6,
+                "sodium_mg": 86,
+                "prep_minutes": 2,
+                "ingredients": [
+                    {
+                        "name": "Apple",
+                        "quantity": 140.0,
+                        "unit": "g",
+                        "note": "sliced"
+                    },
+                    {
+                        "name": "Peanut butter",
+                        "quantity": 24.9,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Slice the apple.",
+                    "Serve with the peanut butter for dipping."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 400,
+                "calories": 450,
+                "protein_g": 11.2,
+                "carbs_g": 50.6,
+                "fat_g": 22.5,
+                "fiber_g": 6.0,
+                "sugar_g": 20.0,
+                "sodium_mg": 110,
+                "prep_minutes": 2,
+                "ingredients": [
+                    {
+                        "name": "Apple",
+                        "quantity": 180.0,
+                        "unit": "g",
+                        "note": "sliced"
+                    },
+                    {
+                        "name": "Peanut butter",
+                        "quantity": 32.0,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Slice the apple.",
+                    "Serve with the peanut butter for dipping."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 500,
+                "calories": 550,
+                "protein_g": 13.8,
+                "carbs_g": 61.9,
+                "fat_g": 27.5,
+                "fiber_g": 7.3,
+                "sugar_g": 24.4,
+                "sodium_mg": 134,
+                "prep_minutes": 2,
+                "ingredients": [
+                    {
+                        "name": "Apple",
+                        "quantity": 220.0,
+                        "unit": "g",
+                        "note": "sliced"
+                    },
+                    {
+                        "name": "Peanut butter",
+                        "quantity": 39.1,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Slice the apple.",
+                    "Serve with the peanut butter for dipping."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 600,
+                "calories": 650,
+                "protein_g": 16.2,
+                "carbs_g": 73.1,
+                "fat_g": 32.5,
+                "fiber_g": 8.7,
+                "sugar_g": 28.9,
+                "sodium_mg": 159,
+                "prep_minutes": 2,
+                "ingredients": [
+                    {
+                        "name": "Apple",
+                        "quantity": 260.0,
+                        "unit": "g",
+                        "note": "sliced"
+                    },
+                    {
+                        "name": "Peanut butter",
+                        "quantity": 46.2,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Slice the apple.",
+                    "Serve with the peanut butter for dipping."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 700,
+                "calories": 750,
+                "protein_g": 18.8,
+                "carbs_g": 84.4,
+                "fat_g": 37.5,
+                "fiber_g": 10.0,
+                "sugar_g": 33.3,
+                "sodium_mg": 183,
+                "prep_minutes": 2,
+                "ingredients": [
+                    {
+                        "name": "Apple",
+                        "quantity": 300.0,
+                        "unit": "g",
+                        "note": "sliced"
+                    },
+                    {
+                        "name": "Peanut butter",
+                        "quantity": 53.3,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Slice the apple.",
+                    "Serve with the peanut butter for dipping."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 800,
+                "calories": 850,
+                "protein_g": 21.2,
+                "carbs_g": 95.6,
+                "fat_g": 42.5,
+                "fiber_g": 11.3,
+                "sugar_g": 37.8,
+                "sodium_mg": 208,
+                "prep_minutes": 2,
+                "ingredients": [
+                    {
+                        "name": "Apple",
+                        "quantity": 340.0,
+                        "unit": "g",
+                        "note": "sliced"
+                    },
+                    {
+                        "name": "Peanut butter",
+                        "quantity": 60.4,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Slice the apple.",
+                    "Serve with the peanut butter for dipping."
+                ],
+                "notes": "Sample data for local development."
+            }
+        ]
+    },
+    {
+        "name": "Sample Greek Yogurt Protein Cup",
+        "slug": "sample-greek-yogurt-protein-cup",
+        "meal_types": ["high_protein_snack"],
+        "image": null,
+        "dietary_tags": ["vegetarian", "gluten_free"],
+        "versions": [
+            {
+                "calorie_range": 0,
+                "calories": 150,
+                "protein_g": 16.9,
+                "carbs_g": 15.0,
+                "fat_g": 2.5,
+                "fiber_g": 0.7,
+                "sugar_g": 5.3,
+                "sodium_mg": 30,
+                "prep_minutes": 3,
+                "ingredients": [
+                    {
+                        "name": "Greek yogurt",
+                        "quantity": 83.3,
+                        "unit": "g",
+                        "note": "0% fat"
+                    },
+                    {
+                        "name": "Honey",
+                        "quantity": 3.3,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Granola",
+                        "quantity": 10.0,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Spoon the yogurt into a bowl.",
+                    "Drizzle with honey and top with granola."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 200,
+                "calories": 250,
+                "protein_g": 28.1,
+                "carbs_g": 25.0,
+                "fat_g": 4.2,
+                "fiber_g": 1.1,
+                "sugar_g": 8.9,
+                "sodium_mg": 50,
+                "prep_minutes": 3,
+                "ingredients": [
+                    {
+                        "name": "Greek yogurt",
+                        "quantity": 138.9,
+                        "unit": "g",
+                        "note": "0% fat"
+                    },
+                    {
+                        "name": "Honey",
+                        "quantity": 5.6,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Granola",
+                        "quantity": 16.7,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Spoon the yogurt into a bowl.",
+                    "Drizzle with honey and top with granola."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 300,
+                "calories": 350,
+                "protein_g": 39.4,
+                "carbs_g": 35.0,
+                "fat_g": 5.8,
+                "fiber_g": 1.6,
+                "sugar_g": 12.4,
+                "sodium_mg": 70,
+                "prep_minutes": 3,
+                "ingredients": [
+                    {
+                        "name": "Greek yogurt",
+                        "quantity": 194.4,
+                        "unit": "g",
+                        "note": "0% fat"
+                    },
+                    {
+                        "name": "Honey",
+                        "quantity": 7.8,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Granola",
+                        "quantity": 23.3,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Spoon the yogurt into a bowl.",
+                    "Drizzle with honey and top with granola."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 400,
+                "calories": 450,
+                "protein_g": 50.6,
+                "carbs_g": 45.0,
+                "fat_g": 7.5,
+                "fiber_g": 2.0,
+                "sugar_g": 16.0,
+                "sodium_mg": 90,
+                "prep_minutes": 3,
+                "ingredients": [
+                    {
+                        "name": "Greek yogurt",
+                        "quantity": 250.0,
+                        "unit": "g",
+                        "note": "0% fat"
+                    },
+                    {
+                        "name": "Honey",
+                        "quantity": 10.0,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Granola",
+                        "quantity": 30.0,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Spoon the yogurt into a bowl.",
+                    "Drizzle with honey and top with granola."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 500,
+                "calories": 550,
+                "protein_g": 61.9,
+                "carbs_g": 55.0,
+                "fat_g": 9.2,
+                "fiber_g": 2.4,
+                "sugar_g": 19.6,
+                "sodium_mg": 110,
+                "prep_minutes": 3,
+                "ingredients": [
+                    {
+                        "name": "Greek yogurt",
+                        "quantity": 305.6,
+                        "unit": "g",
+                        "note": "0% fat"
+                    },
+                    {
+                        "name": "Honey",
+                        "quantity": 12.2,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Granola",
+                        "quantity": 36.7,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Spoon the yogurt into a bowl.",
+                    "Drizzle with honey and top with granola."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 600,
+                "calories": 650,
+                "protein_g": 73.1,
+                "carbs_g": 65.0,
+                "fat_g": 10.8,
+                "fiber_g": 2.9,
+                "sugar_g": 23.1,
+                "sodium_mg": 130,
+                "prep_minutes": 3,
+                "ingredients": [
+                    {
+                        "name": "Greek yogurt",
+                        "quantity": 361.1,
+                        "unit": "g",
+                        "note": "0% fat"
+                    },
+                    {
+                        "name": "Honey",
+                        "quantity": 14.4,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Granola",
+                        "quantity": 43.3,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Spoon the yogurt into a bowl.",
+                    "Drizzle with honey and top with granola."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 700,
+                "calories": 750,
+                "protein_g": 84.4,
+                "carbs_g": 75.0,
+                "fat_g": 12.5,
+                "fiber_g": 3.3,
+                "sugar_g": 26.7,
+                "sodium_mg": 150,
+                "prep_minutes": 3,
+                "ingredients": [
+                    {
+                        "name": "Greek yogurt",
+                        "quantity": 416.7,
+                        "unit": "g",
+                        "note": "0% fat"
+                    },
+                    {
+                        "name": "Honey",
+                        "quantity": 16.7,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Granola",
+                        "quantity": 50.0,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Spoon the yogurt into a bowl.",
+                    "Drizzle with honey and top with granola."
+                ],
+                "notes": "Sample data for local development."
+            },
+            {
+                "calorie_range": 800,
+                "calories": 850,
+                "protein_g": 95.6,
+                "carbs_g": 85.0,
+                "fat_g": 14.2,
+                "fiber_g": 3.8,
+                "sugar_g": 30.2,
+                "sodium_mg": 170,
+                "prep_minutes": 3,
+                "ingredients": [
+                    {
+                        "name": "Greek yogurt",
+                        "quantity": 472.2,
+                        "unit": "g",
+                        "note": "0% fat"
+                    },
+                    {
+                        "name": "Honey",
+                        "quantity": 18.9,
+                        "unit": "g",
+                        "note": ""
+                    },
+                    {
+                        "name": "Granola",
+                        "quantity": 56.7,
+                        "unit": "g",
+                        "note": ""
+                    }
+                ],
+                "steps": [
+                    "Spoon the yogurt into a bowl.",
+                    "Drizzle with honey and top with granola."
+                ],
+                "notes": "Sample data for local development."
+            }
+        ]
+    }
+]
